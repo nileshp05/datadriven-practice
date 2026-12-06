@@ -2,7 +2,7 @@
 
 *The longest stretch that never turns around.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_one_way_street)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_one_way_street)
 
 ## How it went
 
