@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-10-03 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Easy | 2026-10-03 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-02 |
-| [Where the Money Went](./practice/sql/where-the-money-went) | SQL | Medium | 2026-10-01 |
+| [Where the Money Went](./practice/sql/where-the-money-went) | SQL | Hard | 2026-10-01 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-10-01 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-09-29 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-09-25 |

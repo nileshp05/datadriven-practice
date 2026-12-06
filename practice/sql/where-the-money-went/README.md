@@ -2,7 +2,7 @@
 
 *Allocated on paper. Spent for real. Reconcile the two.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_money_went)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_money_went)
 
 ## How it went
 
