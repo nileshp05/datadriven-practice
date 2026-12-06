@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [The Standings](./practice/sql/the-standings) | SQL | Hard | 2026-10-09 |
 | [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-10-09 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Easy | 2026-10-08 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-10-08 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-08 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-10-08 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-07 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-06 |
