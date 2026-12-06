@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-06 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-03 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-03 |
-| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-10-03 |
+| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-03 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-03 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-02 |
 | [Where the Money Went](./practice/sql/where-the-money-went) | SQL | Hard | 2026-10-01 |
