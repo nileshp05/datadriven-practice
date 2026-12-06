@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Easy | 2026-10-10 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Easy | 2026-10-10 |
-| [Running Tab](./practice/sql/running-tab) | SQL | Medium | 2026-10-10 |
+| [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-10-10 |
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-10-10 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-10-10 |
 | [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-10-09 |
