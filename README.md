@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-10-08 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-07 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-06 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-03 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-03 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-03 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-03 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-03 |
