@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-10-01 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-09-29 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-09-25 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-09-24 |
+| [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-24 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-09-24 |
 
 <!-- datadriven:index:end -->
