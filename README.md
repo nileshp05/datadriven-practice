@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-10-12 |
-| [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-10-12 |
+| [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-12 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-11 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-11 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-10-11 |
