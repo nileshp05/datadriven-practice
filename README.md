@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-10-10 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-10-10 |
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-10-10 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-10-10 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-10-10 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-10-09 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-10-09 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-08 |
