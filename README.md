@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-03 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-10-02 |
 | [Where the Money Went](./practice/sql/where-the-money-went) | SQL | Hard | 2026-10-01 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-10-01 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-10-01 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-09-29 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-09-25 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-24 |
