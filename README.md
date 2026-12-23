@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_seal_9453), committ
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-11 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-11 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-10-11 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-10-11 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-10-11 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-10 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-10 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-10-10 |
