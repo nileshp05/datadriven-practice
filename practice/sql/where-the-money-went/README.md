@@ -1,6 +1,6 @@
 # Where the Money Went
 
-*Allocated on paper. Spent for real. Reconcile the two.*
+*The budget and the bill finally meet*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_money_went)
 
