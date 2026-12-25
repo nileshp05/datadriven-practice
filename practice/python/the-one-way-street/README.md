@@ -1,6 +1,6 @@
 # The One-Way Street
 
-*The longest stretch that never turns around.*
+*Keep falling and you might win*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_one_way_street)
 
